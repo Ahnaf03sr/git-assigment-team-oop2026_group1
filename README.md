@@ -2,7 +2,7 @@
 Group Members 
 1 Rahul Ahnaf
 <br>
-2 (Write your name here)
+2 Wanninayaka, Thushara
 <br>
 3 (Write your name here)
 <br>
