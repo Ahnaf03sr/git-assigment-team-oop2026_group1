@@ -4,5 +4,6 @@ public class Main {
 
         System.out.println("My name is Thushara Chaminda ");
         System.out.println("My name is Kabid Azad ");
+        System.out.println("My name is Md Ishrak Rahman");
     }
 }
